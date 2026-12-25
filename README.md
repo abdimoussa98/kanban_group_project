@@ -65,6 +65,6 @@ Ruby 2.7.2, Rails 6.1, PostgreSQL, Webpacker 5 (Node 14), Bootstrap 4 and Devise
 ## Authors
 
 - Marrisa Dobmeier
-- Abdurlahman Moussa
+- Abdulrahman Moussa
 - Prentice Britton
 - Jeremy Albin
